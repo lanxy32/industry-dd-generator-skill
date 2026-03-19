@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业尽调报告生成器"
+  short_description: "生成可校验的行业尽调报告"
+  default_prompt: "Use $industry-dd-generator to research a company and produce a source-cited Chinese industry due diligence report."

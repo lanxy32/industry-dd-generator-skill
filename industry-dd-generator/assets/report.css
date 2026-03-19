@@ -1,0 +1,157 @@
+@page {
+  size: A4;
+  margin: 18mm 16mm 18mm 16mm;
+}
+body {
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 11pt;
+  line-height: 1.65;
+  color: #1f2937;
+}
+h1, h2, h3, h4 {
+  color: #173f7a;
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  page-break-after: avoid;
+}
+h1 {
+  font-size: 24pt;
+  border-bottom: 2px solid #173f7a;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+h2 {
+  font-size: 16pt;
+  margin-top: 22px;
+  margin-bottom: 10px;
+  background: #eef4fb;
+  padding: 6px 10px;
+  border-left: 4px solid #173f7a;
+}
+h3 { font-size: 13pt; margin-top: 16px; }
+p, li { 
+  orphans: 3; 
+  widows: 3; 
+  text-align: justify;
+  text-justify: inter-word;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 16px 0;
+  font-size: 10pt;
+}
+th, td {
+  border: 1px solid #b8c7dc;
+  padding: 6px 8px;
+  vertical-align: middle;
+}
+th {
+  background: #dfe9f7;
+  color: #173f7a;
+  font-weight: 700;
+}
+blockquote {
+  margin: 12px 0;
+  padding: 8px 12px;
+  border-left: 4px solid #7aa2d6;
+  background: #f7fbff;
+}
+code { font-family: "DejaVu Sans Mono", monospace; }
+hr { border: none; border-top: 1px solid #cfd9e7; margin: 20px 0; }
+
+/* 目录样式 */
+nav#TOC {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f9fbfd;
+  border: 1px solid #dce6f1;
+  border-radius: 5px;
+  page-break-after: avoid;
+}
+nav#TOC::before {
+  content: "目录";
+  display: block;
+  font-size: 16pt;
+  font-weight: bold;
+  color: #173f7a;
+  margin-bottom: 10px;
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}
+nav#TOC ul {
+  padding-left: 20px;
+  margin: 0;
+  list-style-type: none;
+}
+nav#TOC ul ul {
+  padding-left: 30px;
+}
+nav#TOC li {
+  margin: 6px 0;
+  line-height: 1.8;
+}
+nav#TOC a {
+  color: #173f7a;
+  text-decoration: none;
+  display: block;
+}
+nav#TOC a:hover {
+  text-decoration: underline;
+}
+
+/* 附录信源表格样式优化 */
+/* 针对3列表格：信源级别 | 来源名称 | URL/获取方式 */
+/* 列宽比例优化：20% + 42% + 38% = 100% */
+body table th:first-child,
+body table td:first-child {
+  width: 20% !important;
+  text-align: center !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;  /* 防止文字竖排 */
+}
+
+body table th:nth-child(2),
+body table td:nth-child(2) {
+  width: 42% !important;
+  text-align: left !important;
+  word-wrap: break-word !important;
+  word-break: break-word !important;
+  padding: 8px 12px !important;
+}
+
+body table th:nth-child(3),
+body table td:nth-child(3) {
+  width: 38% !important;
+  text-align: left !important;
+  word-wrap: break-word !important;
+  word-break: break-all !important;
+  padding: 8px 12px !important;
+}
+
+/* 表格行间距优化 */
+table tbody tr {
+  page-break-inside: avoid;
+}
+
+/* 表头加粗并增加内边距 */
+table thead th {
+  padding: 10px 12px !important;
+  font-size: 11pt !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;  /* 表头文字不换行 */
+}
+
+/* 表格内容单元格增加内边距 */
+table tbody td {
+  padding: 8px 12px !important;
+  line-height: 1.7 !important;
+}
+
+/* 确保表格边框清晰 */
+table {
+  border: 1px solid #b8c7dc !important;
+}
+
+table th, table td {
+  border: 1px solid #b8c7dc !important;
+}
